@@ -115,8 +115,9 @@ export function Contact() {
             {cards.map((c) => (
               <a
                 key={c.label}
-                href="#"
-                aria-label={`${c.label} (link coming soon)`}
+                href={c.href}
+                {...(c.external ? { target: "_blank", rel: "noreferrer noopener" } : {})}
+                aria-label={`${c.label}: ${c.value}`}
                 className="panel group flex items-center gap-4 p-6"
               >
                 <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-border bg-surface-2/60 text-primary transition-colors group-hover:border-primary/50">
