@@ -22,8 +22,8 @@ export function ResumeCta() {
               Download my resume to explore my technical skills, experience and projects.
             </p>
             <a
-              href="/resume.pdf"
-              download
+              href="/Satyam-Maurya-DevOps-Engineer-Resume.pdf"
+              download="Satyam-Maurya-DevOps-Engineer-Resume.pdf"
               className="mt-9 inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.03]"
               style={{ background: "var(--gradient-brand)" }}
             >
