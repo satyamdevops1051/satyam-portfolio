@@ -1,11 +1,43 @@
 import { useState, type FormEvent } from "react";
-import { Github, Linkedin, Mail, Send, Check } from "lucide-react";
+import { Github, Linkedin, Mail, Phone, MapPin, Send, Check } from "lucide-react";
 import { Reveal, SectionHeading } from "./primitives";
 
 const cards = [
-  { label: "GitHub", value: "Link coming soon", icon: Github },
-  { label: "LinkedIn", value: "Link coming soon", icon: Linkedin },
-  { label: "Email", value: "Email coming soon", icon: Mail },
+  {
+    label: "GitHub",
+    value: "github.com/satyamdevops1051",
+    icon: Github,
+    href: "https://github.com/satyamdevops1051",
+    external: true,
+  },
+  {
+    label: "LinkedIn",
+    value: "linkedin.com/in/satyammaurya",
+    icon: Linkedin,
+    href: "https://linkedin.com/in/satyammaurya",
+    external: true,
+  },
+  {
+    label: "Email",
+    value: "satyamdevops1051@gmail.com",
+    icon: Mail,
+    href: "mailto:satyamdevops1051@gmail.com",
+    external: false,
+  },
+  {
+    label: "Phone",
+    value: "+91 8081301051",
+    icon: Phone,
+    href: "tel:+918081301051",
+    external: false,
+  },
+  {
+    label: "Location",
+    value: "Lucknow, India",
+    icon: MapPin,
+    href: "https://maps.google.com/?q=Lucknow,India",
+    external: true,
+  },
 ];
 
 export function Contact() {
@@ -83,8 +115,9 @@ export function Contact() {
             {cards.map((c) => (
               <a
                 key={c.label}
-                href="#"
-                aria-label={`${c.label} (link coming soon)`}
+                href={c.href}
+                {...(c.external ? { target: "_blank", rel: "noreferrer noopener" } : {})}
+                aria-label={`${c.label}: ${c.value}`}
                 className="panel group flex items-center gap-4 p-6"
               >
                 <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-border bg-surface-2/60 text-primary transition-colors group-hover:border-primary/50">

@@ -1,16 +1,16 @@
 import { Reveal, SectionHeading } from "./primitives";
 
 const responsibilities = [
-  "Provisioned and managed Azure infrastructure.",
+  "Provisioned and managed Azure infrastructure end-to-end.",
   "Worked with Resource Groups, Virtual Machines, VNets and Subnets.",
   "Configured Storage Accounts and Network Security Groups.",
-  "Implemented Infrastructure as Code using Terraform.",
-  "Worked with Terraform Modules.",
-  "Implemented Terraform Remote State Backend.",
-  "Used for_each with nested maps for infrastructure deployment.",
-  "Worked with Git and GitHub for version control.",
-  "Performed Linux administration and command-line operations.",
-  "Gained practical exposure to Docker and Kubernetes fundamentals.",
+  "Implemented Infrastructure as Code using Terraform and Terraform Modules.",
+  "Implemented Terraform Remote State Backend on Azure Storage.",
+  "Used for_each with nested maps for scalable infrastructure deployment.",
+  "Built CI/CD pipelines with GitHub Actions and Azure DevOps.",
+  "Applied DevSecOps scanning with tfsec, TFLint, Gitleaks and Infracost.",
+  "Containerized applications with Docker and deployed workloads to Kubernetes.",
+  "Performed Linux administration and used Git/GitHub for version control.",
 ];
 
 export function Experience() {
@@ -28,9 +28,11 @@ export function Experience() {
           <Reveal className="panel p-7 sm:p-10">
             <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-4 sm:flex sm:items-center sm:justify-between">
               <div className="min-w-0">
-                <h3 className="text-xl font-semibold sm:text-2xl">DevOps Intern</h3>
+                <h3 className="text-xl font-semibold sm:text-2xl">
+                  DevOps Intern — DevOps Insiders
+                </h3>
                 <p className="mt-1 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-                  Internship
+                  April 2025 – August 2026
                 </p>
               </div>
               <span className="shrink-0 rounded-full border border-primary/40 bg-primary/10 px-3.5 py-1.5 text-xs font-medium text-primary">

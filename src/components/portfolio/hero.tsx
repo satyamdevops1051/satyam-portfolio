@@ -100,8 +100,8 @@ export function Hero() {
               View My Projects <ArrowRight size={16} />
             </a>
             <a
-              href="/resume.pdf"
-              download
+              href="/Satyam-Maurya-DevOps-Engineer-Resume.pdf"
+              download="Satyam-Maurya-DevOps-Engineer-Resume.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/70 px-6 py-3 text-sm font-semibold transition-colors hover:border-primary/50"
             >
               <Download size={16} /> Download Resume
@@ -120,15 +120,19 @@ export function Hero() {
             </span>
             <span className="h-px w-8 bg-border" />
             <a
-              href="#"
-              aria-label="GitHub profile (link coming soon)"
+              href="https://github.com/satyamdevops1051"
+              target="_blank"
+              rel="noreferrer noopener"
+              aria-label="GitHub profile"
               className="grid h-11 w-11 place-items-center rounded-xl border border-border bg-surface/60 transition-colors hover:border-primary/50 hover:text-primary"
             >
               <Github size={18} />
             </a>
             <a
-              href="#"
-              aria-label="LinkedIn profile (link coming soon)"
+              href="https://linkedin.com/in/satyammaurya"
+              target="_blank"
+              rel="noreferrer noopener"
+              aria-label="LinkedIn profile"
               className="grid h-11 w-11 place-items-center rounded-xl border border-border bg-surface/60 transition-colors hover:border-primary/50 hover:text-primary"
             >
               <Linkedin size={18} />

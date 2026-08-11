@@ -4,9 +4,21 @@ import { Reveal, SectionHeading } from "./primitives";
 const projects = [
   {
     n: "01",
-    title: "Azure Landing Zone",
-    body: "Designed and provisioned Azure infrastructure following Landing Zone concepts using Terraform, including resource groups, networking and supporting cloud resources.",
-    tech: ["Azure", "Terraform", "VNets", "Subnets", "NSG", "Resource Groups"],
+    title:
+      "End-to-End Azure DevOps Infrastructure Automation using Terraform, Docker & Kubernetes",
+    body: "Automated the full Azure infrastructure lifecycle with Terraform, containerized applications with Docker and deployed them to Kubernetes, wired through CI/CD pipelines with GitHub Actions and Azure DevOps plus DevSecOps scanning.",
+    tech: [
+      "Azure",
+      "Terraform",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "Azure DevOps",
+      "tfsec",
+      "TFLint",
+      "Gitleaks",
+      "Infracost",
+    ],
   },
   {
     n: "02",
