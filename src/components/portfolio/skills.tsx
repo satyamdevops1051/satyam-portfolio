@@ -1,5 +1,13 @@
 import { useState } from "react";
-import { Cloud, FileCode2, Container, TerminalSquare, GitBranch } from "lucide-react";
+import {
+  Cloud,
+  FileCode2,
+  Container,
+  TerminalSquare,
+  GitBranch,
+  Workflow,
+  ShieldCheck,
+} from "lucide-react";
 import { Reveal, SectionHeading } from "./primitives";
 
 const groups = [
@@ -9,6 +17,7 @@ const groups = [
     icon: Cloud,
     items: [
       "Microsoft Azure",
+      "Azure Networking",
       "Azure Landing Zone",
       "Resource Groups",
       "Virtual Machines",
@@ -23,6 +32,18 @@ const groups = [
     label: "Infrastructure as Code",
     icon: FileCode2,
     items: ["Terraform", "Terraform Modules", "Remote State", "for_each", "Nested Maps"],
+  },
+  {
+    key: "cicd",
+    label: "CI/CD",
+    icon: Workflow,
+    items: ["GitHub Actions", "Azure DevOps", "Pipelines", "Automated Deployments"],
+  },
+  {
+    key: "devsecops",
+    label: "DevSecOps",
+    icon: ShieldCheck,
+    items: ["DevSecOps", "tfsec", "TFLint", "Gitleaks", "Infracost"],
   },
   { key: "containers", label: "Containers", icon: Container, items: ["Docker", "Kubernetes"] },
   { key: "os", label: "Operating System", icon: TerminalSquare, items: ["Linux", "PowerShell"] },
