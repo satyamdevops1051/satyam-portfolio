@@ -1,4 +1,5 @@
 import { Github, Linkedin, ArrowRight, Download, Mail } from "lucide-react";
+import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 function CloudDiagram() {
   return (
@@ -100,7 +101,7 @@ export function Hero() {
               View My Projects <ArrowRight size={16} />
             </a>
             <a
-              href="/Satyam-Maurya-DevOps-Engineer-Resume.pdf"
+              href={resumeAsset.url}
               download="Satyam-Maurya-DevOps-Engineer-Resume.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/70 px-6 py-3 text-sm font-semibold transition-colors hover:border-primary/50"
             >

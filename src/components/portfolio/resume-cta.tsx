@@ -1,4 +1,5 @@
 import { Download, FileText } from "lucide-react";
+import resumeAsset from "@/assets/resume.pdf.asset.json";
 import { Reveal } from "./primitives";
 
 export function ResumeCta() {
