@@ -30,8 +30,8 @@ const groups = [
 ];
 
 export function Skills() {
-  const [active, setActive] = useState(groups[0].key);
-  const current = groups.find((g) => g.key === active) ?? groups[0];
+  const [active, setActive] = useState<string>("cloud");
+  const current = groups.find((g) => g.key === active) ?? groups[0]!;
 
   return (
     <section id="skills" className="relative py-24 sm:py-32">
