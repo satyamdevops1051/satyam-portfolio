@@ -6,7 +6,6 @@ import { Expertise } from "@/components/portfolio/expertise";
 import { Skills } from "@/components/portfolio/skills";
 import { Experience } from "@/components/portfolio/experience";
 import { Projects } from "@/components/portfolio/projects";
-import { Toolchain } from "@/components/portfolio/toolchain";
 import { WhatIBuild } from "@/components/portfolio/what-i-build";
 import { ResumeCta } from "@/components/portfolio/resume-cta";
 import { Contact, Footer } from "@/components/portfolio/contact";
@@ -63,7 +62,6 @@ function Index() {
         <Skills />
         <Experience />
         <Projects />
-        <Toolchain />
         <WhatIBuild />
         <ResumeCta />
         <Contact />
