@@ -1,16 +1,15 @@
 import { Reveal, SectionHeading } from "./primitives";
 
 const responsibilities = [
-  "Provisioned and managed Azure infrastructure end-to-end.",
-  "Worked with Resource Groups, Virtual Machines, VNets and Subnets.",
-  "Configured Storage Accounts and Network Security Groups.",
-  "Implemented Infrastructure as Code using Terraform and Terraform Modules.",
-  "Implemented Terraform Remote State Backend on Azure Storage.",
-  "Used for_each with nested maps for scalable infrastructure deployment.",
-  "Built CI/CD pipelines with GitHub Actions and Azure DevOps.",
-  "Applied DevSecOps scanning with tfsec, TFLint, Gitleaks and Infracost.",
-  "Containerized applications with Docker and deployed workloads to Kubernetes.",
-  "Performed Linux administration and used Git/GitHub for version control.",
+  "Assisted in managing Microsoft Azure cloud infrastructure and resources.",
+  "Worked with Terraform for infrastructure provisioning and management.",
+  "Used Git for version control, code reviews and collaboration.",
+  "Supported Azure DevOps, CI/CD pipelines and deployment workflows.",
+  "Assisted with Azure networking and cloud security configurations.",
+  "Performed basic Linux administration and troubleshooting.",
+  "Worked with PostgreSQL for database management and SQL queries.",
+  "Have basic knowledge of Docker and Kubernetes.",
+  "Maintained technical documentation and followed DevOps best practices.",
 ];
 
 export function Experience() {

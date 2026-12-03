@@ -13,46 +13,55 @@ import { Reveal, SectionHeading } from "./primitives";
 const groups = [
   {
     key: "cloud",
-    label: "Cloud",
+    label: "Cloud & Networking",
     icon: Cloud,
     items: [
       "Microsoft Azure",
       "Azure Networking",
-      "Azure Landing Zone",
       "Resource Groups",
-      "Virtual Machines",
       "Virtual Networks",
       "Subnets",
-      "NSG",
+      "Network Security Groups",
+      "Virtual Machines",
       "Storage Accounts",
+      "Private Endpoints",
+      "Service Endpoints",
+      "Azure DNS",
+      "Private DNS Zones",
     ],
   },
   {
     key: "iac",
     label: "Infrastructure as Code",
     icon: FileCode2,
-    items: ["Terraform", "Terraform Modules", "Remote State", "for_each", "Nested Maps"],
+    items: ["Terraform", "Terraform Modules", "Remote State", "for_each", "Reusable Modules"],
   },
   {
     key: "cicd",
     label: "CI/CD",
     icon: Workflow,
-    items: ["GitHub Actions", "Azure DevOps", "Pipelines", "Automated Deployments"],
+    items: ["Azure DevOps", "Azure DevOps Classic", "YAML Pipelines", "GitHub Actions", "CI/CD Workflows"],
   },
   {
     key: "devsecops",
     label: "DevSecOps",
     icon: ShieldCheck,
-    items: ["DevSecOps", "tfsec", "TFLint", "Gitleaks", "Infracost"],
+    items: ["DevSecOps Practices", "tfsec (Explored)", "TFLint (Explored)", "Gitleaks (Explored)", "Infracost (Explored)"],
   },
-  { key: "containers", label: "Containers", icon: Container, items: ["Docker", "Kubernetes"] },
-  { key: "os", label: "Operating System", icon: TerminalSquare, items: ["Linux", "PowerShell"] },
+  {
+    key: "containers",
+    label: "Containers",
+    icon: Container,
+    items: ["Docker (Basic)", "Kubernetes (Basic)"],
+  },
+  { key: "os", label: "OS & Database", icon: TerminalSquare, items: ["Linux", "PostgreSQL", "SQL Queries"] },
   { key: "vcs", label: "Version Control", icon: GitBranch, items: ["Git", "GitHub"] },
 ];
 
 export function Skills() {
   const [active, setActive] = useState<string>("cloud");
-  const current = groups.find((g) => g.key === active) ?? groups[0]!;
+  const current = groups.find((g) => g.key === active);
+  if (!current) return null;
 
   return (
     <section id="skills" className="relative py-24 sm:py-32">

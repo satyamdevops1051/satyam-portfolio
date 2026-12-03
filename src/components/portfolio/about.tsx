@@ -4,8 +4,8 @@ const areas = [
   "Microsoft Azure",
   "Azure Landing Zone",
   "Terraform",
-  "Docker",
-  "Kubernetes",
+  "Docker (Basic)",
+  "Kubernetes (Basic)",
   "Linux",
   "Git",
   "GitHub",
@@ -30,10 +30,10 @@ export function About() {
         <div className="mt-14 grid gap-8 lg:grid-cols-[1.15fr_0.85fr]">
           <Reveal className="panel p-8 sm:p-10">
             <p className="text-lg leading-relaxed text-muted-foreground">
-              I am a DevOps Engineer with hands-on experience in Microsoft Azure, Terraform, cloud
-              infrastructure, networking and automation. I enjoy designing reliable infrastructure
-              using Infrastructure as Code and continuously improving deployment and operational
-              processes.
+              I am a DevOps Engineer with hands-on experience in Azure, Terraform, cloud networking
+              and infrastructure automation. My focus is on repeatable Infrastructure as Code,
+              reliable delivery workflows and secure cloud deployments. I have basic knowledge of
+              Docker and Kubernetes.
             </p>
 
             <p className="eyebrow mt-10">Technical areas</p>
@@ -71,7 +71,7 @@ export function About() {
                   ["Focus", "Cloud Infrastructure"],
                   ["Primary Cloud", "Microsoft Azure"],
                   ["IaC", "Terraform"],
-                  ["Orchestration", "Docker · Kubernetes"],
+                  ["Containers", "Docker · Kubernetes (Basic)"],
                 ].map(([k, v]) => (
                   <div
                     key={k}

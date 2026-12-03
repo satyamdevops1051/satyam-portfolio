@@ -119,8 +119,10 @@ export function Navbar() {
             ))}
             <li className="flex items-center gap-3 pt-4">
               <a
-                href="#"
-                aria-label="GitHub profile (link coming soon)"
+                href="https://github.com/satyamdevops1051"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="GitHub profile"
                 className="grid h-10 w-10 place-items-center rounded-xl border border-border"
               >
                 <Github size={16} />
